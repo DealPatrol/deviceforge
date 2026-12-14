@@ -1,35 +1,32 @@
 # DeviceForge
 
-AI-powered Cloud Phone Farm Management Platform.
+AI-powered Cloud Phone Farm Management Platform with built-in anti-block protections.
 
-One-up on DeviceFarm: cheaper plans, built-in AI automation, open dashboard for managing hundreds of isolated Android devices, proxies, and tasks.
+## Anti-Block Architecture
+
+To keep devices from getting blocked:
+
+- **One device = one unique fingerprint** (IMEI, Android ID, MAC, model variation)
+- **One dedicated sticky proxy per device** (mobile/residential preferred)
+- **Geo consistency**: timezone, language, and locale match the proxy country
+- **Human-like automation**: randomized delays, warm-up sequences, rate limits
+- **No shared signals**: cookies, recovery emails, or payment methods isolated
 
 ## Features
 
-- Dashboard for creating/managing devices
-- Proxy assignment per device
-- Automation workflows (AI-assisted)
-- Team sharing
-- Usage-based billing simulation
-- Modern editorial UI
+- Dashboard with per-device proxy + fingerprint controls
+- AI automation with built-in humanization
+- Usage tracking and alerts
+- Ready for real cloud phone backends (GeeLark, DeviceFarm API, etc.)
 
-## Quick Start
+## Pricing (undercuts DeviceFarm)
 
-```bash
-npm install
-npm run dev
-```
-
-Open http://localhost:3000
+- Starter $29/mo (20 devices)
+- Pro $79/mo (100 devices + AI)
+- Enterprise custom
 
 ## Deploy
 
-Ready for Vercel. Connect this repo and deploy.
+Live on Vercel. Repo auto-deploys on push.
 
-## Business Model
-
-- Starter: $29/mo for 20 devices (undercut DeviceFarm's $39.99)
-- Pro: $79/mo for 100 devices + AI automations
-- Enterprise: custom
-
-Target: agencies, e-com, social growth teams. Expect first revenue in <2 weeks with outreach + landing.
+Target revenue in week 1–2 via cold outreach to agencies.
