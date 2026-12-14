@@ -1,0 +1,14 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --paper: #f3eee6;
+  --ink: #1c1915;
+  --brass: #8a5a2b;
+}
+
+body {
+  background: var(--paper);
+  color: var(--ink);
+}
